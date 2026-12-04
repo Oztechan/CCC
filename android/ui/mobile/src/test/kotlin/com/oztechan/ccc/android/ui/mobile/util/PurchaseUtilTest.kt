@@ -15,7 +15,7 @@ internal class PurchaseUtilTest {
         )
         val premiumDataList = productDetailsLists.toPremiumDataList()
 
-        productDetailsLists.zip(premiumDataList) { first, second ->
+        productDetailsLists.zip(premiumDataList).forEach { (first, second) ->
             assertEquals(first.id, second.id)
             assertEquals(first.price, second.cost)
             assertEquals(first.description, second.duration)
@@ -31,7 +31,7 @@ internal class PurchaseUtilTest {
 
         val oldPurchaseList = purchaseLists.toOldPurchaseList()
 
-        purchaseLists.zip(oldPurchaseList) { first, second ->
+        purchaseLists.zip(oldPurchaseList).forEach { (first, second) ->
             assertEquals(first.purchaseTime, second.date)
             val type = PremiumType.getById(first.products.firstOrNull())
             assertEquals(type, second.type)

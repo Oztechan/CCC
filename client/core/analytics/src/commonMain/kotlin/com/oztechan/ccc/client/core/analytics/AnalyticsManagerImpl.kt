@@ -18,10 +18,10 @@ internal class AnalyticsManagerImpl : AnalyticsManager {
     override fun trackScreen(screenName: ScreenName) {
         firebaseAnalytics.logEvent(
             FirebaseAnalyticsEvents.SCREEN_VIEW,
-            buildMap<String, String> {
-                FirebaseAnalyticsParam.SCREEN_NAME to screenName.getScreenName()
+            mapOf(
+                FirebaseAnalyticsParam.SCREEN_NAME to screenName.getScreenName(),
                 FirebaseAnalyticsParam.SCREEN_CLASS to screenName.getScreenName()
-            }
+            )
         )
     }
 
