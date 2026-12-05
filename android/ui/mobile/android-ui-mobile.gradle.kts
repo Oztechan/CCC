@@ -14,6 +14,7 @@ android {
     ProjectSettings.apply {
         namespace = Modules.Android.UI.mobile.packageName
         compileSdk = COMPILE_SDK_VERSION
+        compileSdkMinor = COMPILE_SDK_MINOR_VERSION
         defaultConfig.minSdk = MIN_SDK_VERSION
 
         compileOptions {
