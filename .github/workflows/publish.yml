@@ -8,7 +8,7 @@ on:
 jobs:
 
   PublishRelease:
-    uses: Oztechan/Global/.github/workflows/reusable-publish.yml@1e2fd0ceb006ce2738ab83229226a6652735a850 # v1.0.170
+    uses: Oztechan/Global/.github/workflows/reusable-publish.yml@a662fc394e6c617ad09a26612f61a84b21888316 # v1.0.171
     with:
       slack_channel: "ccc-github"
     secrets:
