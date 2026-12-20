@@ -1,7 +1,7 @@
 [submodule "submodule/LogMob"]
 	path = submodule/LogMob
 	url = https://github.com/SubMob/LogMob.git
-	branch = v3.0.27
+	branch = v3.0.28
 [submodule "submodule/ScopeMob"]
 	path = submodule/ScopeMob
 	url = https://github.com/SubMob/ScopeMob.git
