@@ -272,9 +272,9 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  bundler (= 4.1.3)
+  bundler (= 4.1.4)
   fastlane (= 2.243.0)
   fastlane-plugin-firebase_app_distribution (= 1.0.0)
 
 BUNDLED WITH
-  4.1.3
+  4.1.4
