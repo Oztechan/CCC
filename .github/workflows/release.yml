@@ -61,7 +61,7 @@ jobs:
     steps:
 
       - name: Setup Gradle Repo
-        uses: Oztechan/Global/actions/setup-gradle-repo@a662fc394e6c617ad09a26612f61a84b21888316 # v1.0.171
+        uses: Oztechan/Global/actions/setup-gradle-repo@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
 
       - name: Adding secret files
         uses: ./.github/actions/add-secret-files
@@ -215,7 +215,7 @@ jobs:
       status: ${{ steps.status.outputs.status }}
     steps:
       - name: Setup Gradle Repo
-        uses: Oztechan/Global/actions/setup-gradle-repo@a662fc394e6c617ad09a26612f61a84b21888316 # v1.0.171
+        uses: Oztechan/Global/actions/setup-gradle-repo@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
 
       - name: Adding secret files
         uses: ./.github/actions/add-secret-files
