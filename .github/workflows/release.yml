@@ -135,7 +135,7 @@ jobs:
           serviceAccountJson: service_account.json
           packageName: mustafaozhan.github.com.mycurrencies
           releaseFiles: app-google-release.aab
-          track: internal
+          tracks: internal
           status: completed
 
       - name: Delete App Bundle
