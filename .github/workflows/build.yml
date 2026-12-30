@@ -61,7 +61,7 @@ jobs:
     steps:
 
       - name: Setup Gradle Repo
-        uses: Oztechan/Global/actions/setup-gradle-repo@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
+        uses: Oztechan/Global/actions/setup-gradle-repo@aca2276a46be10a0d65b9aacf1c1bb2c37cb50c1 # v1.0.173
 
       - name: Adding secret files
         uses: ./.github/actions/add-secret-files
@@ -77,7 +77,7 @@ jobs:
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
 
       - name: Disable Kotlin incremental native for CI
-        uses: Oztechan/Global/actions/disable-kotlin-incremental-native@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
+        uses: Oztechan/Global/actions/disable-kotlin-incremental-native@aca2276a46be10a0d65b9aacf1c1bb2c37cb50c1 # v1.0.173
 
       - name: Build
         # iOS unit-test binaries transitively link `-framework FirebaseCore` (via GitLive), which is

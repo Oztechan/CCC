@@ -14,7 +14,7 @@ on:
 
 jobs:
   ProjectAutomations:
-    uses: Oztechan/Global/.github/workflows/reusable-project.yml@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
+    uses: Oztechan/Global/.github/workflows/reusable-project.yml@aca2276a46be10a0d65b9aacf1c1bb2c37cb50c1 # v1.0.173
     with:
       project_id: 13
     secrets:
